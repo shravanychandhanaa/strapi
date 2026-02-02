@@ -1,0 +1,61 @@
+Strapi Monorepo Setup & Content Modeling Assignment
+This repository contains the setup and configuration for the Strapi Headless CMS, built from the official source monorepo. This project demonstrates the ability to set up a development environment, manage a monorepo structure, and configure custom Content Types.
+
+🚀 Getting Started
+1. Forking and Cloning
+I forked the official Strapi repository and cloned it to my local machine to maintain a personal version of the setup.
+
+Bash
+git clone https://github.com/shravanychandhanaa/strapi.git
+cd strapi
+2. Installation and Build
+I utilized yarn to handle the workspace dependencies and ran the initial setup to link the internal packages.
+
+Bash
+# Install dependencies
+yarn install
+
+# Run the monorepo setup
+yarn setup
+3. Running the Development Environment
+To explore the CMS, I used the provided getstarted example application. To ensure a smooth development experience, I ran the Admin Panel in "watch" mode to see real-time changes.
+
+Terminal 1: Admin Panel Watch Mode
+
+Bash
+cd ./packages/core/admin
+yarn watch
+Terminal 2: Example Application
+
+Bash
+cd ./examples/getstarted
+yarn develop
+🏗 Project Folder Structure
+During the exploration of the Strapi monorepo, the following key directories were identified:
+
+/packages: Contains the core logic, including the Admin panel and the Strapi engine.
+
+/examples: Pre-configured Strapi applications used for testing and demonstrations.
+
+/examples/getstarted/src/api: The location where custom Content Types (like Products) are generated and stored.
+
+💎 Sample Content Type: Product
+I created a Product collection type to simulate an E-commerce data structure.
+
+Fields configured:
+
+Name (Text): The name of the product.
+
+Description (Blocks): Detailed product information.
+
+Image (Media): uploaded an image.
+
+Result: I successfully created and published a sample product entry via the Admin Panel at http://localhost:1337/admin.
+
+🎥 Demonstration
+Loom Video Link: https://drive.google.com/file/d/1y2xhCHVKXZg1bQcvKwGnniUS-2ix6r4D/view?usp=sharing
+
+Pull Request: [Insert Your PR Link Here]
+
+
+
